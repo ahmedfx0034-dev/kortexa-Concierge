@@ -195,8 +195,8 @@
       "style": "kortexa-light",
       "arm": "explore",
       "draft_id": "c_637703fd31",
-      "status": "filled",
-      "reason": null
+      "status": "skipped",
+      "reason": "not approved"
     },
     {
       "id": "2026-11-29-1",
