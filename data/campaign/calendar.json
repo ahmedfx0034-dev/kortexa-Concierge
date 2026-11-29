@@ -206,8 +206,8 @@
       "style": "kortexa-dark",
       "arm": "explore",
       "draft_id": "c_327d0b091a",
-      "status": "filled",
-      "reason": null
+      "status": "skipped",
+      "reason": "not approved"
     },
     {
       "id": "2026-11-29-2",
@@ -217,8 +217,8 @@
       "style": "kortexa-light",
       "arm": "explore",
       "draft_id": "c_56a7bea9a9",
-      "status": "filled",
-      "reason": null
+      "status": "skipped",
+      "reason": "not approved"
     },
     {
       "id": "2026-11-29-3",
