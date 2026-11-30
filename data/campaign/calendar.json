@@ -228,8 +228,8 @@
       "style": "kortexa-bold",
       "arm": "explore",
       "draft_id": "c_b3522e1c6a",
-      "status": "filled",
-      "reason": null
+      "status": "skipped",
+      "reason": "not approved"
     },
     {
       "id": "2026-11-30-1",
