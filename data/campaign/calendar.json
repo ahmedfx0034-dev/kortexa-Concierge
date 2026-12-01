@@ -261,8 +261,8 @@
       "style": "kortexa-bold",
       "arm": "explore",
       "draft_id": "c_9281952cc5",
-      "status": "filled",
-      "reason": null
+      "status": "skipped",
+      "reason": "not approved"
     },
     {
       "id": "2026-12-01-1",
